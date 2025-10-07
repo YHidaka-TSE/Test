@@ -1,5 +1,9 @@
 {
-  "pages": {},
+  "pages": {
+    "/": {
+      "viewPath": "Test View"
+    }
+  },
   "sharedDocks": {
     "cornerPriority": "top-bottom"
   }
