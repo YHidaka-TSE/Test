@@ -1,0 +1,18 @@
+{
+  "scope": "C",
+  "version": 2,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "window.bin",
+    "thumbnail.png"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2025-10-02T07:40:38Z"
+    },
+    "xml-format-version": 1,
+    "lastModificationSignature": "e973d5e9aeb80c4df298308c581f21f4cbb1a63ba8e9abdc67dff70214b1c2fe"
+  }
+}
